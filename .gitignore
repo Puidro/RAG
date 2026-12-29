@@ -1,0 +1,15 @@
+# Secrets : ne jamais versionner
+.env
+.env.*
+!.env.example
+
+# Environnement et caches
+.venv/
+__pycache__/
+*.pyc
+.vscode/
+
+# Index et résultats générés (reconstruits au premier lancement)
+database/*
+!database/.gitkeep
+resultats_comparaison_llm.csv

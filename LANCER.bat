@@ -1,0 +1,11 @@
+@echo off
+chcp 65001 >nul
+cd /d "%~dp0"
+if not exist ".venv\Scripts\python.exe" (
+  echo Lancez d abord INSTALLER.bat
+  pause
+  exit /b 1
+)
+rem Usage : LANCER.bat 0  (local)  ou  LANCER.bat 1  (API). Sans valeur : la question est posee.
+".venv\Scripts\python.exe" lancer.py %1
+pause
